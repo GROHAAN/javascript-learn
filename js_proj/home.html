@@ -3,10 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>home page</title>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="home.css">
+
 </head>
 <body>
-    <h1>welcome to home page</h1>
-    
+
+    <nav>
+    <div class="logo">ABHI.com</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    </nav>
+
+
+  <div class="hero">
+    <h1>Welcome to My Homepage</h1>
+  </div>
+
+  <div class="content">
+    <div class="card">
+      <h2>Do</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, blanditiis.</p>
+    </div>
+    <div class="card">
+      <h2>Whatever</h2>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint nulla eos amet.</p>
+    </div>
+    <div class="card">
+      <h2>You Want</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo.</p>
+    </div>
+  </div>
+
+  <!-- SHOW API DATA -->
+
+  <table border="4" >
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Body</th>
+            </tr>
+        </thead>
+
+        <tbody id="showdata">
+
+        </tbody>
+    </table>
+
+<script src="script.js"></script>
 </body>
 </html>

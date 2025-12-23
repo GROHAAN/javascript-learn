@@ -2,7 +2,7 @@
 
 // let num = [2,3,5,6,7,4,3]
 
-// let newarr = num.map( (e)=>{
+// let newarr = num.map((e)=>{
 //     return e*2
 // })
 
@@ -37,10 +37,22 @@
 
 // by map function
 
-let arr = [10,20,30,40,50]
+// let arr = [10,20,30,40,50]
 
 
-let rev=arr.filter((e)=> e>20)
-console.log(rev);
+// let rev=arr.filter((e)=> e>20)
+// console.log(rev);
 
 
+
+num = [10,20,30,40,50]
+// let arr = num.filter((e)=> e>=30 && e%2==0)
+// let arr = num.reduce((acc,value)=> acc+value,0)
+
+// or we can also write like
+
+let  arr = num.reduce((acc,value)=>{
+    return acc*value
+},1);
+
+console.log(arr);

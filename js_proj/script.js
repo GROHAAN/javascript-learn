@@ -39,7 +39,9 @@ let signup=()=>{
     if (!(Pass.match(/[1234567890]/)&&
         Pass.match(/[!@#$^&*]/)&&
         Pass.match(/[a-z]/)&&
-        Pass.match(/[A-Z]/))){
+        Pass.match(/[A-Z]/)))
+        // Pass.match(/[]/)
+        {
 
             Errpass.innerHTML="please enter strong password"
             Errpass.style.color='red'
@@ -62,8 +64,8 @@ let signup=()=>{
     return false
 }
 
-console.log(localStorage.getItem("email"));
-console.log(localStorage.getItem("password"));
+// console.log(localStorage.getItem("email"));
+// console.log(localStorage.getItem("password"));
 
 
 
